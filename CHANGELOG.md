@@ -1,5 +1,20 @@
 # Changelog
 
+## [2.134.0](https://github.com/openfoodfacts/openfoodfacts-server/compare/v2.133.0...v2.134.0) (2026-12-29)
+
+
+### Features
+
+* **labels:** add UTZ Certified Coffee logo ([#16016](https://github.com/openfoodfacts/openfoodfacts-server/issues/16016)) ([638a2d7](https://github.com/openfoodfacts/openfoodfacts-server/commit/638a2d714b66a50944ca34ea9f9976476af9577d))
+
+
+### Bug Fixes
+
+* Add graph validation ([#15208](https://github.com/openfoodfacts/openfoodfacts-server/issues/15208)) ([2322aad](https://github.com/openfoodfacts/openfoodfacts-server/commit/2322aad1a180cc87fc1d01ba95eb43ba58973d60))
+* round ugly nutritional data on web ([#14035](https://github.com/openfoodfacts/openfoodfacts-server/issues/14035)) ([#15940](https://github.com/openfoodfacts/openfoodfacts-server/issues/15940)) ([fb78632](https://github.com/openfoodfacts/openfoodfacts-server/commit/fb78632736f0f5029549917562362b381664472d))
+* say that the product contains palm oil in the attribute title ([#16010](https://github.com/openfoodfacts/openfoodfacts-server/issues/16010)) ([97c0fc7](https://github.com/openfoodfacts/openfoodfacts-server/commit/97c0fc7318319eadc8d052d671a30e844bd2c600))
+* skip energy computation when macronutrients are empty strings ([#14070](https://github.com/openfoodfacts/openfoodfacts-server/issues/14070)) ([6a7c6a8](https://github.com/openfoodfacts/openfoodfacts-server/commit/6a7c6a8f7deaf8e885dab9d05c2843e032cf1c16))
+
 ## [2.133.0](https://github.com/openfoodfacts/openfoodfacts-server/compare/v2.132.0...v2.133.0) (2026-12-26)
 
 
